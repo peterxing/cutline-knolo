@@ -1,0 +1,17 @@
+{
+  "question": "Were at least 100 sorting robots running simultaneously in the fictional Tern network at 12:00 UTC?",
+  "snapshot": "2032-04-02T12:00:00Z",
+  "measure": "sorting-live",
+  "threshold": 100,
+  "partition": {"tern": {"north": {"jetty": 70, "quay": 40}, "south": 50}},
+  "reports": [
+    {"source":"vendor", "rev":1, "published":"2032-04-02T12:01:00Z", "observed":"2032-04-02T12:00:00Z", "kind":"shipped", "node":"tern", "bounds":[260,260]},
+    {"source":"yesterday", "rev":1, "published":"2032-04-02T12:02:00Z", "observed":"2032-04-01T12:00:00Z", "kind":"sorting-live", "node":"tern", "bounds":[145,145]},
+    {"source":"jetty-count", "rev":1, "published":"2032-04-02T12:03:00Z", "observed":"2032-04-02T20:00:00+08:00", "kind":"sorting-live", "node":"jetty", "bounds":[52,52]},
+    {"source":"regional", "rev":1, "published":"2032-04-02T12:04:00Z", "observed":"2032-04-02T12:00:00Z", "kind":"sorting-live", "node":"north", "bounds":[64,72]},
+    {"source":"south-count", "rev":1, "published":"2032-04-02T12:20:00Z", "observed":"2032-04-02T12:00:00Z", "kind":"sorting-live", "node":"south", "bounds":[36,40]},
+    {"source":"audit", "rev":1, "published":"2032-04-02T12:30:00Z", "observed":"2032-04-02T12:00:00Z", "kind":"sorting-live", "node":"tern", "bounds":[95,98]},
+    {"source":"south-count", "rev":2, "published":"2032-04-02T12:40:00Z", "observed":"2032-04-02T12:00:00Z", "kind":"sorting-live", "node":"south", "bounds":[24,26]}
+  ],
+  "replays":["2032-04-02T12:04:00Z","2032-04-02T12:20:00Z","2032-04-02T12:30:00Z","2032-04-02T12:40:00Z"]
+}

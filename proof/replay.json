@@ -1,0 +1,152 @@
+{
+  "rules": {
+    "clock": {
+      "rule": "skills/clock/SKILL.md",
+      "receipt": "proof/clock.receipt.json",
+      "objectId": "sha256-879a0120cd33c4ebafc02f6ad9bddde9390de50f1fc2d35078a7bce13c4ac804",
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-632d1c9a79c969795d2577a6bfaf88697c1d92d3657e3eb08650e1ab6bef7577",
+      "pack": {
+        "byteSha256": "05a9c4fb379faf8a3e994c9079eb8ac5e6a0f33113ca1f6b1677c0cb719fa7e8",
+        "stateRoot": "sha256-1cfec76737b5933a728f9383d08bd1a1a4da259abf4591a0d1a9e9d8ca8335d1"
+      }
+    },
+    "revision": {
+      "rule": "skills/revision/SKILL.md",
+      "receipt": "proof/revision.receipt.json",
+      "objectId": "sha256-e20decaa2fa54be2ab4ef0fbeedf0cb7e4a6522efa6a53664dc7bae1c508857d",
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-16dc2fa74e0d0841ed5e7fce2e0e9bc36610e9b61268eb6a25ff4647a46d5b78",
+      "pack": {
+        "byteSha256": "05a9c4fb379faf8a3e994c9079eb8ac5e6a0f33113ca1f6b1677c0cb719fa7e8",
+        "stateRoot": "sha256-1cfec76737b5933a728f9383d08bd1a1a4da259abf4591a0d1a9e9d8ca8335d1"
+      }
+    },
+    "scope": {
+      "rule": "skills/scope/SKILL.md",
+      "receipt": "proof/scope.receipt.json",
+      "objectId": "sha256-edc9def6475863280e5438174aef1df898df793bbaf529cffd4fc95fa6086d15",
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-d02ff3f62604c041aed85800003354081f982c95e612deeccb5176db7c0d0f40",
+      "pack": {
+        "byteSha256": "05a9c4fb379faf8a3e994c9079eb8ac5e6a0f33113ca1f6b1677c0cb719fa7e8",
+        "stateRoot": "sha256-1cfec76737b5933a728f9383d08bd1a1a4da259abf4591a0d1a9e9d8ca8335d1"
+      }
+    },
+    "overlap": {
+      "rule": "skills/overlap/SKILL.md",
+      "receipt": "proof/overlap.receipt.json",
+      "objectId": "sha256-6fe250c2e2f8a84a5f4b2f1c77968fa4d38eb16b27c7686bae4d25577704ffd4",
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-408d41a1372c3d7303381a23740981a696db691bc570252edae8bdc9c8090730",
+      "pack": {
+        "byteSha256": "05a9c4fb379faf8a3e994c9079eb8ac5e6a0f33113ca1f6b1677c0cb719fa7e8",
+        "stateRoot": "sha256-1cfec76737b5933a728f9383d08bd1a1a4da259abf4591a0d1a9e9d8ca8335d1"
+      }
+    },
+    "decision": {
+      "rule": "skills/decision/SKILL.md",
+      "receipt": "proof/decision.receipt.json",
+      "objectId": "sha256-aff0492f9a165e3fd8b97c28832f8b386a95666255bb920f000d1ab499a3e647",
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-cb0c9767011d8f29b451088d91961d4ccd670caa2b77d6cc67c738dc19448f28",
+      "pack": {
+        "byteSha256": "05a9c4fb379faf8a3e994c9079eb8ac5e6a0f33113ca1f6b1677c0cb719fa7e8",
+        "stateRoot": "sha256-1cfec76737b5933a728f9383d08bd1a1a4da259abf4591a0d1a9e9d8ca8335d1"
+      }
+    }
+  },
+  "snapshots": [
+    {
+      "as_of": "2032-04-02T12:04:00Z",
+      "verdict": "OPEN",
+      "range": [
+        64,
+        122
+      ],
+      "minimum": {
+        "jetty": 52,
+        "quay": 12,
+        "south": 0
+      },
+      "maximum": {
+        "jetty": 52,
+        "quay": 20,
+        "south": 50
+      },
+      "trace": {
+        "jetty-count:1": "overlap:included",
+        "regional:1": "overlap:included",
+        "vendor:1": "scope:wrong-measure",
+        "yesterday:1": "clock:not-target-observation"
+      }
+    },
+    {
+      "as_of": "2032-04-02T12:20:00Z",
+      "verdict": "YES",
+      "range": [
+        100,
+        112
+      ],
+      "minimum": {
+        "jetty": 52,
+        "quay": 12,
+        "south": 36
+      },
+      "maximum": {
+        "jetty": 52,
+        "quay": 20,
+        "south": 40
+      },
+      "trace": {
+        "jetty-count:1": "overlap:included",
+        "regional:1": "overlap:included",
+        "south-count:1": "overlap:included",
+        "vendor:1": "scope:wrong-measure",
+        "yesterday:1": "clock:not-target-observation"
+      }
+    },
+    {
+      "as_of": "2032-04-02T12:30:00Z",
+      "verdict": "CONFLICT",
+      "node": "tern",
+      "floor": 100,
+      "ceiling": 98,
+      "trace": {
+        "audit:1": "overlap:included",
+        "jetty-count:1": "overlap:included",
+        "regional:1": "overlap:included",
+        "south-count:1": "overlap:included",
+        "vendor:1": "scope:wrong-measure",
+        "yesterday:1": "clock:not-target-observation"
+      }
+    },
+    {
+      "as_of": "2032-04-02T12:40:00Z",
+      "verdict": "NO",
+      "range": [
+        95,
+        98
+      ],
+      "minimum": {
+        "jetty": 52,
+        "quay": 19,
+        "south": 24
+      },
+      "maximum": {
+        "jetty": 52,
+        "quay": 20,
+        "south": 26
+      },
+      "trace": {
+        "audit:1": "overlap:included",
+        "jetty-count:1": "overlap:included",
+        "regional:1": "overlap:included",
+        "south-count:1": "revision:superseded",
+        "south-count:2": "overlap:included",
+        "vendor:1": "scope:wrong-measure",
+        "yesterday:1": "clock:not-target-observation"
+      }
+    }
+  ]
+}
